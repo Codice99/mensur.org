@@ -6,10 +6,6 @@ categories: [mesmerism, western-esotericism, symbolism]
 tags: [Mesmerism, animal magnetism, Western esotericism, symbolism, intellectual history]
 ---
 
-Mesmerism occupies a distinctive place in the history of Western esotericism, medicine, psychology and symbolic imagination.
+What did an eighteenth-century observer think he saw when a voice, a gesture or the arrangement of a room changed the way another person felt? The language of animal magnetism offered an answer. Its invisible fluid belonged to a period in which medicine, natural philosophy and ritual could meet without agreeing on what lay between them. The doctrine opens a window onto the history of attention: the way expectation enters the body, how authority is staged, and why an experience can seem to disclose its own explanation.
 
-Associated with animal magnetism, altered states, invisible forces and the threshold between science and occult philosophy, Mesmerism became one of the great modern examples of how European culture interpreted influence, perception, body, mind and hidden correspondences.
-
-Within Mensur, Mesmerism is approached not as a therapeutic claim, but as a historical and intellectual field: a way of studying the symbolic imagination of Europe, the emergence of psychological modernity, the language of invisible forces and the cultural border between science, ritual and esoteric speculation.
-
-This line belongs to the broader study of symbolism, Western esotericism, intellectual history and the formation of modern European consciousness.
+Mensur approaches Mesmerism as a subject in the history of ideas, rather than as a therapy. In the half-light between medicine and occult philosophy, older ways of imagining hidden correspondences met questions that would become familiar to modern psychology. The interest lies partly in what that encounter failed to settle. An impression may be powerful and its cause still obscure; neither fact makes the other less worth studying.
